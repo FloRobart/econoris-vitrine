@@ -40,6 +40,7 @@ export async function buildLlms(site: URL | undefined, full: boolean) {
     '- Mois financier calé sur le jour de paie : le salaire est détecté automatiquement et le budget va de paie à paie.',
     '- Opérations à venir : les dépenses futures sont déduites du budget avant d’être payées.',
     '- Abonnements récurrents : mensuels, trimestriels, semestriels, annuels, intégrés automatiquement.',
+    "- Rappels par notification pour noter ses dépenses (lundi et vendredi à 13 h par défaut, jours, heure et fréquence réglables), et notification de l'argent disponible quelques jours avant la paie.",
     "- Indice de gestion d'argent : 0 = on dépense ce qu'on gagne, 100 = on gagne deux fois plus qu'on ne dépense ; l'épargne n'est pas comptée comme une dépense.",
     '- Plus de 50 catégories de dépenses et de revenus.',
     '- Thème clair et sombre.',

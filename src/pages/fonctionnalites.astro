@@ -54,6 +54,17 @@ const sections = [
     ],
   },
   {
+    id: 'rappels',
+    icon: 'bell',
+    screenshot: null,
+    title: 'Des rappels pour penser à noter',
+    text: [
+      "Le plus difficile dans un budget, c'est de penser à noter ses dépenses. Econoris vous le rappelle par une notification : par défaut le lundi et le vendredi à 13 h, pour les dépenses du week-end puis celles de la semaine. Vous choisissez les jours, l'heure et la fréquence : toutes les semaines, ou une semaine sur deux, trois ou quatre.",
+      "Quelques jours avant votre prochaine paie (de 5 à 10 jours, 7 par défaut), une notification vous indique l'argent encore disponible jusqu'à la fin de votre mois financier. Une seule fois par mois, et chaque rappel se désactive en un geste.",
+      "Les notifications arrivent même quand Econoris est fermé : dans l'application Android, sans aucun service Google, et dans le navigateur, sur ordinateur, sur Android et sur iPhone (une fois Econoris ajouté à l'écran d'accueil, avec iOS 16.4 ou plus récent).",
+    ],
+  },
+  {
     id: 'indice',
     icon: 'gauge',
     screenshot: null,
@@ -108,7 +119,7 @@ const sections = [
 
 <BaseLayout
   title="Fonctionnalités : reste à dépenser, abonnements, mois financier"
-  description="Découvrez les fonctionnalités d'Econoris : reste à dépenser en temps réel, mois calé sur votre paie, dépenses à venir, suivi des abonnements et indice de gestion. 100 % gratuit."
+  description="Découvrez les fonctionnalités d'Econoris : reste à dépenser en temps réel, mois calé sur votre paie, dépenses à venir, suivi des abonnements, rappels et indice de gestion. 100 % gratuit."
   schema={[softwareApplication(Astro.site, screenshots), breadcrumbs(Astro.site, crumbs)]}
 >
   <section class="container page-hero">
