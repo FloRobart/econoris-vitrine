@@ -7,7 +7,7 @@ const crumbs = [{ name: 'Confidentialité', path: '/confidentialite/' }];
 const appHost = new URL(SITE.appUrl).host;
 
 // Update this date whenever the content of the policy changes.
-const lastUpdated = new Date('2026-11-06');
+const lastUpdated = new Date('2026-12-09');
 const dateFormat = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
 ---
 
@@ -54,6 +54,15 @@ const dateFormat = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
         récurrence), pour calculer votre budget.
       </li>
       <li>
+        <strong>Vos réglages de notifications</strong> (jours, heure et fréquence des rappels, rappel de fin de mois,
+        fuseau horaire), pour vous envoyer vos rappels à la bonne heure, sur tous vos appareils.
+      </li>
+      <li>
+        Si vous activez les notifications dans un navigateur, <strong>l'adresse d'abonnement de ce navigateur</strong>
+        à son service de notifications, avec ses clés de chiffrement, pour lui envoyer vos rappels. Elle est effacée
+        quand vous désactivez les notifications de ce navigateur, et après une déconnexion, au rappel suivant.
+      </li>
+      <li>
         <strong>Des données techniques</strong> (adresse IP, date et nature des requêtes, ainsi que l'adresse email
         du compte qui les envoie), conservées temporairement dans les journaux du serveur pour la sécurité et la
         protection contre les abus.
@@ -70,7 +79,9 @@ const dateFormat = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
       téléphone uniquement ce qui lui est nécessaire : votre jeton de connexion (pour rester connecté), votre adresse
       email et le jeton temporaire reçu pendant la connexion, votre choix de thème clair ou sombre, et le brouillon
       de l'opération ou de l'abonnement que vous êtes en train de saisir. Vos opérations et abonnements restent sur
-      le serveur : aucune copie n'en est gardée sur votre appareil. Le jeton temporaire est effacé dès que la
+      le serveur : aucune copie n'en est gardée sur votre appareil. Sur Android, seules les notifications planifiées
+      restent sur le téléphone jusqu'à leur affichage, avec l'argent disponible du mois quand le rappel de fin de mois
+      est activé. Le jeton temporaire est effacé dès que la
       connexion aboutit, et le jeton de connexion à la déconnexion ; le reste peut être effacé en vidant les données
       du site dans votre navigateur, ou les données de l'application sur votre téléphone.
     </p>
@@ -95,7 +106,7 @@ const dateFormat = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
     </p>
 
     <h2>Qui peut accéder à vos données</h2>
-    <p>Seul {SITE.author.name} administre le service. Deux prestataires interviennent techniquement :</p>
+    <p>Seul {SITE.author.name} administre le service. Ces prestataires interviennent techniquement :</p>
     <ul>
       <li><strong>{SITE.host.name}</strong>, l'hébergeur des serveurs, en France.</li>
       <li>
@@ -104,19 +115,26 @@ const dateFormat = new Intl.DateTimeFormat('fr-FR', { dateStyle: 'long' });
         États-Unis. Ce transfert est encadré par le cadre de protection des données UE–États-Unis (Data Privacy
         Framework), reconnu par la Commission européenne comme offrant un niveau de protection adéquat.
       </li>
+      <li>
+        <strong>Le service de notifications de votre navigateur</strong> (Google pour Chrome, Mozilla pour Firefox,
+        Apple pour Safari, Microsoft pour Edge), seulement si vous activez les notifications dans ce navigateur : il
+        transmet vos rappels jusqu'à lui. Leur contenu est chiffré de bout en bout, ce service ne peut pas le lire.
+        L'application Android n'en utilise aucun : elle planifie ses notifications elle-même, sur le téléphone.
+      </li>
     </ul>
 
     <h2>Durée de conservation</h2>
     <p>
-      Vos données de compte (adresse email, opérations, abonnements) sont conservées <strong>tant que votre compte
+      Vos données de compte (adresse email, opérations, abonnements, réglages de notifications) sont conservées <strong>tant que votre compte
       existe</strong>. Elles sont définitivement effacées lorsque vous demandez la suppression de votre compte.
     </p>
 
     <h2 id="suppression-compte">Supprimer votre compte et vos données</h2>
     <p>
       Pour supprimer votre compte, écrivez à <a href={`mailto:${SITE.author.email}?subject=Suppression%20de%20mon%20compte%20Econoris`}>{SITE.author.email}</a>
-      depuis l'adresse email de votre compte Econoris. Votre compte et toutes les données associées (opérations et
-      abonnements) sont alors définitivement supprimés, dans un délai d'un mois au maximum, et vous recevez une
+      depuis l'adresse email de votre compte Econoris. Votre compte et toutes les données associées (opérations,
+      abonnements et réglages de notifications) sont alors définitivement supprimés, dans un délai d'un mois au
+      maximum, et vous recevez une
       confirmation par email.
     </p>
 
