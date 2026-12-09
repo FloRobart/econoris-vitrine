@@ -60,6 +60,10 @@ export const FAQS: Faq[] = [
     a: "Oui. Vous enregistrez chaque abonnement une seule fois (mensuel, trimestriel, semestriel ou annuel) et Econoris l'intègre automatiquement à vos dépenses à venir. Vous voyez ainsi combien vos abonnements vous coûtent chaque mois et ils sont toujours déduits de votre reste à dépenser.",
   },
   {
+    q: 'Econoris peut-il me rappeler de noter mes dépenses ?',
+    a: "Oui. Econoris envoie une notification pour vous rappeler de noter vos dépenses, par défaut le lundi et le vendredi à 13 h ; vous choisissez les jours, l'heure et la fréquence dans votre profil. Quelques jours avant votre paie, une autre notification vous indique l'argent encore disponible jusqu'à la fin de votre mois financier. Les notifications fonctionnent dans l'application Android et dans le navigateur, sur ordinateur, Android et iPhone (Econoris ajouté à l'écran d'accueil).",
+  },
+  {
     q: 'Mes données sont-elles en sécurité ?',
     a: "Econoris ne vous demande ni vos identifiants bancaires, ni votre RIB, ni votre carte. Vos données sont hébergées en France, chez OVH, et ne sont ni vendues ni utilisées à des fins publicitaires. La connexion se fait sans mot de passe, par code envoyé par email, et le code source est public : chacun peut vérifier comment les données sont traitées. Vous pouvez supprimer votre compte et toutes vos données sur simple demande.",
   },

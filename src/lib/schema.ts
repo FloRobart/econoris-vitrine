@@ -79,6 +79,8 @@ export function softwareApplication(site: URL | undefined, screenshots: Record<s
       'Mois financier aligné sur la date de paie',
       'Dépenses et revenus à venir',
       'Suivi des abonnements (mensuel, trimestriel, semestriel, annuel)',
+      'Rappels par notification pour noter ses dépenses',
+      "Notification de l'argent disponible avant la fin du mois",
       "Indice de gestion d'argent",
       'Plus de 50 catégories de dépenses et revenus',
       'Connexion sans mot de passe par code email',
