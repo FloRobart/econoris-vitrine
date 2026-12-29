@@ -6,11 +6,7 @@
 FROM dhi.io/node:24-alpine3.23-dev@sha256:bef23378636b0574fc7048f6a5bf10ab89a5ddf853011c593cb33c092ad41dd3 AS builder
 WORKDIR /app
 
-# The public URL is required for SEO (canonical, sitemap, Open Graph).
-# The .env file is not copied into the image, so this default is the production value.
-ARG SITE_URL=https://econoris.fr
-ENV SITE_URL=${SITE_URL} \
-    ASTRO_TELEMETRY_DISABLED=1
+ENV ASTRO_TELEMETRY_DISABLED=1
 
 # The build runs as a non-root user: a compromised dependency cannot alter the stage
 RUN chown node:node /app
