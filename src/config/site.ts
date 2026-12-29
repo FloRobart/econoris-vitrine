@@ -15,6 +15,9 @@ export const SITE = {
   locale: 'fr_FR',
   themeColor: '#FCB82A',
 
+  /** Public address of the site, written in its pages (canonical, sitemap, Open Graph). */
+  url: 'https://econoris.fr',
+
   /** Application web (là où les utilisateurs se connectent). */
   appUrl: 'https://app.econoris.fr',
 

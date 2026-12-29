@@ -1,4 +1,4 @@
-# Production only. Development uses docker-compose.dev.yml.
+# Production only. For the development, see the README.
 # No "build" section: a missing image must fail, not trigger a compilation on the server.
 services:
   econoris-vitrine:

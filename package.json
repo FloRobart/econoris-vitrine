@@ -2,12 +2,11 @@
   "name": "econoris-vitrine",
   "description": "Site vitrine d'Econoris, l'application gratuite de gestion de budget.",
   "type": "module",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "private": true,
   "license": "GPL-3.0-only",
   "scripts": {
     "dev": "astro dev",
-    "dev-docker": "docker compose -f docker-compose.dev.yml up",
     "build": "astro build",
     "preview": "astro preview",
     "og": "node scripts/generate-og.mjs",
